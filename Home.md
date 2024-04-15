@@ -19,7 +19,7 @@ María García Paredes
 
 
 ***
-Principales fuentes bibliográficas:
+## Principales fuentes bibliográficas:
 
 Libro: [Scrum Master](https://www.scrummanager.com/files/scrum_master.pdf)
 
