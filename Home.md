@@ -6,7 +6,7 @@ Este proyecto tiene como objetivo la comprensión del funcionamiento de un traba
 
 ***
 
-## Integrantes:
+## Integrantes
 Antonia Añazco Guenkova
 
 `aag1051@alu.ubu.es`
