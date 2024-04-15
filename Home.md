@@ -16,3 +16,11 @@ María García Paredes
 
 `mgp1046@alu.ubu.es`
 `@mgp1046`
+
+
+***
+Principales fuentes bibliográficas:
+
+Libro: [Scrum Master](https://www.scrummanager.com/files/scrum_master.pdf)
+
+[Agile Aliance](https://www.agilealliance.org/)
