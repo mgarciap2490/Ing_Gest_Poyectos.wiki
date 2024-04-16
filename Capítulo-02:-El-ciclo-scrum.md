@@ -82,9 +82,7 @@ Prácticas y actividades que conforman la rutina de trabajo en Scrum:
 
 ***
 # Enlaces de interés
->Planificación de los sprints:
->https://www.atlassian.com/es/agile/scrum/sprint-planning
->Roles:
->https://www2.deloitte.com/es/es/pages/technology/articles/roles-y-responsabilidades-scrum.html
->Scrum diario:
->https://www.agilealliance.org/glossary/daily-meeting/ 
+Los princiales enlaces de interés son:
+*https://www.atlassian.com/es/agile/scrum/sprint-planning
+*https://www2.deloitte.com/es/es/pages/technology/articles/roles-y-responsabilidades-scrum.html
+*https://www.agilealliance.org/glossary/daily-meeting/ 
