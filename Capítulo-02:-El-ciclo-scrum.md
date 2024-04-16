@@ -1,6 +1,41 @@
 # Resumen de contenidos
-EVENTOS 
+COMPROMETIDOS E IMPLICADOS
+En Scrum, se distingue entre dos roles: "comprometidos" e "implicados". Los comprometidos son aquellos directamente involucrados en la construcción del producto o desarrollo del servicio, mientras que los implicados son otras partes interesadas como dirección, gerencia o marketing. Se utiliza la analogía de cerdos y gallinas para ilustrar esta diferencia. En la historia de una gallina y un cerdo que consideran abrir un restaurante juntos, el cerdo decide que él estaría verdaderamente comprometido, ya que su participación implica un sacrificio real, mientras que la gallina solo estaría implicada, ya que su contribución sería menos integral y comprometida.
 
+ROLES
+En Scrum, el propietario del producto asume el papel de representante del cliente, tomando decisiones en su nombre. Es responsable de gestionar la pila del producto y participa activamente en la reunión de planificación. Por otro lado, los desarrolladores colaboran de manera cohesionada para obtener el máximo valor posible. El Scrum Master se encarga de garantizar el cumplimiento de las reglas del proceso y de mejorar constantemente las prácticas ágiles del equipo.
+
+ARTEFACTOS
+Herramientas básicas que facilitan la gestión de eventos en Scrum, pueden dividirse en dos categorías: esenciales y adicionales.
+
+Esenciales:
+- Pila de Producto: Esta herramienta prioriza las necesidades del cliente y proporciona trabajo para el equipo. Es una lista dinámica que evoluciona con la comunicación y está organizada según la urgencia de los elementos.
+
+- Pila del Sprint: Utilizada por los desarrolladores, esta lista permite monitorizar el progreso, identificar riesgos y abordar problemas. Su objetivo es guiar el avance hacia el producto final.
+
+Adicionales:
+- Gráfico de Avance: Proporciona una visualización del trabajo pendiente y la velocidad de ejecución de las tareas.
+
+- Gráfico de Producto: Muestra el progreso realizado en el proyecto, indicando cuánto se ha completado en relación con el total.
+
+- Definition of Ready: Establece los criterios que una historia debe cumplir para ser considerada lista para ser desglosada en tareas e incluida en un sprint.
+
+- Definition of Done: Define los estándares que el trabajo debe cumplir para considerarse completado satisfactoriamente.
+
+Incremento:
+
+Se refiere a la parte del producto desarrollada durante un sprint que se considera lista para ser entregada al cliente. Representa un avance tangible en el proyecto.
+
+MEDICIÓN Y ESTIMACIÓN ÁGIL
+Las herramientas de estimación en busca de una planificación realista de la duración de cada sprint, mantienen el ritmo del avance, sincronizan al equipo y establecen fechas de entrega. Para medir el trabajo restante y utilizar unidades relativas, es esencial registrar lo realizado y lo que queda por hacer. La gestión ágil de proyectos contrasta el trabajo realizado con el tiempo estimado, determinando el progreso a través del trabajo pendiente.
+
+Scrum emplea mediciones para estimar el esfuerzo y el tiempo necesario para las actividades asignadas, así como para evaluar el avance del proyecto, especialmente en cada sprint. Las unidades relativas son utilizadas, lo que implica que una misma tarea puede tener diferentes tiempos relativos dependiendo de las circunstancias.
+
+La unidad de medida comúnmente utilizada es el "punto", determinado por cada organización según sus necesidades y criterios. Este punto permite estimar la duración y dificultad de una tarea al compararla con otras ya conocidas. La velocidad del equipo, que representa la cantidad de trabajo completado en un sprint, puede ser estimada en función de estos puntos.
+
+Se distingue entre el tiempo real y el tiempo ideal al calcular el calendario de un sprint. El tiempo ideal considera el esfuerzo sin interrupciones ni distracciones, mientras que el tiempo real tiene en cuenta todos los factores que pueden afectar la duración del sprint.
+
+EVENTOS 
 Prácticas y actividades que conforman la rutina de trabajo en Scrum:
 
 - Sprint: Es la piedra angular de Scrum. El trabajo se divide en sprints, períodos de tiempo limitados que generalmente no exceden las 4 semanas. Cada sprint representa una oportunidad para construir un incremento del producto.
