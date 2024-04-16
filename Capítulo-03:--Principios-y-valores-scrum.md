@@ -102,3 +102,5 @@ Por otro lado, la Pila del Sprint delimita el trabajo de un incremento específi
 > No, los Diagramas de Árbol no son todos iguales ya que no existe un estándar de diagrama de árbol. Hay múltiples variaciones, como el desarrollado por Khurram Bhatti.
 ***
 # Enlaces de interés
+* https://miro.com/es/plantillas/herramienta-retrospectiva/
+* https://miro.com/es/plantillas/podar-arbol-de-producto/ 
