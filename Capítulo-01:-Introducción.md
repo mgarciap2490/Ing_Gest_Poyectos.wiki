@@ -35,12 +35,16 @@ Para simplificar la gestión de proyectos, se pueden utilizan tres conceptos y d
 - Trabajo **secuencial** (una fase no empieza si no finaliza la anterior) o **concurrente** (fases solapadas).
 - Conocimiento basado en **procesos** (explícito) o en **personas** (táctico). 
 
-#### MODELOS DE GESTIÓN:
+#### MODELOS DE GESTIÓN
 - GESTIÓN PREDICTIVA: Ofrece resultados predecibles. Desarrolla proyectos exitosos sin exceder el plazo ni los recursos acordados (modelo tradicional).
 - GESTIÓN EVOLUTIVA: INGENIERÍA CONCURRENTE Y AGILIDAD
 Entrega un producto mínimo viable en el mejor tiempo y posteriormente incrementa su valor de forma continua. Utiliza el solapamiento de fases y su producción se basa en la ingeniería concurrente (procesos) y agilidad (personas).
 
 Scrum es un **modelo ágil** que utiliza desarrollo **incremental**, trabajo **concurrente**, conocimiento basado en **personas** y equipos autogestionados.
+
+### DIFERENCIANDO PRÁCTICAS DE PRINCIPIOS Y VALORES
+
+Para trabajar con Scrum, es importante seguir el marco estándar descrito en los manuales, incluyendo roles, artefactos y eventos. Una vez que se logra un flujo iterativo, es posible adaptar y mejorar prácticas basándose en los principios y valores de Scrum y las características del proyecto o equipo. La segunda parte del manual se enfoca en cómo avanzar más allá de las prácticas iniciales. Ya que sin estos conocimientos teóricos se perderá agilidad.
 
 ***
 
