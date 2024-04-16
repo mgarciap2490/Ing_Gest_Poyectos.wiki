@@ -1,4 +1,20 @@
 # Resumen de contenidos
+EVENTOS 
+
+Prácticas y actividades que conforman la rutina de trabajo en Scrum:
+
+- Sprint: Es la piedra angular de Scrum. El trabajo se divide en sprints, períodos de tiempo limitados que generalmente no exceden las 4 semanas. Cada sprint representa una oportunidad para construir un incremento del producto.
+
+- Reunión de planificación del sprint: Esta reunión marca el inicio de cada sprint y se enfoca en las prioridades y necesidades del cliente. Se abordan preguntas como ¿Por qué es valioso este sprint?, ¿Qué se puede lograr en el sprint?, y ¿Cómo se llevará a cabo el trabajo seleccionado? Se divide en dos partes:
+
+   1. La primera parte es dirigida por el propietario del producto, quien presenta las historias de usuario prioritarias y explica qué se requiere. El objetivo es que todo el equipo comprenda el incremento planeado al finalizar el sprint.
+   2. La segunda parte es una reunión de equipo donde los desarrolladores descomponen, estiman y asignan el trabajo. El equipo divide los elementos de la pila del producto en tareas y estima su esfuerzo, formando así la pila del sprint.
+
+- Scrum diario: Es una reunión diaria breve en la que los desarrolladores sincronizan su trabajo y planifican las siguientes 24 horas. Durante esta reunión se actualiza la pila del sprint y el gráfico de avance. Cada miembro del equipo comparte lo que ha logrado hasta el momento, lo que promueve la comunicación y la colaboración entre los miembros del equipo.
+
+- Revisión del sprint: Al finalizar el sprint, se lleva a cabo una reunión para demostrar el incremento desarrollado y recibir retroalimentación. Todos los miembros del equipo participan. Durante esta reunión, los desarrolladores presentan una comparación entre lo planificado y lo desarrollado, lo que facilita la identificación de posibles ajustes o mejoras.
+
+- Retrospectiva del sprint: Después de la revisión del sprint, se realiza una reunión de retrospectiva donde el equipo reflexiona sobre su forma de trabajar, centrándose en el marco de trabajo, es decir, en el "cómo" se realizó el trabajo. Todos los miembros del equipo participan en esta reunión, que busca identificar oportunidades de mejora y ajustes para futuros sprints.
 
 ***
 # Glosario de términos
