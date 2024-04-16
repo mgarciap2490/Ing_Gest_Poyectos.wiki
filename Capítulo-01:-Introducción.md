@@ -51,7 +51,14 @@ Para trabajar con Scrum, es importante seguir el marco estándar descrito en los
 
 # Glosario de términos
 
+* Gestion predictiva
+> Disciplina tradicional que trata de la planificación, organización, seguimiento y control de los aspectos de un proyecto para alcanzar los objetivos. Realiza el uso más eficiente de los recursos para cumplir plazos costes y calidad.
 
+* Gestión evolutiva
+> Disciplina basada en la ingeniería concurrente y la agilidad para la ejecución progresiva de un proyecto de forma que genere un mínimo producto viable en el menor tiempo posible, y a partir de una primera entrega, exista un incremento continuo del producto.
+
+* Scrum
+> Es un marco de trabajo de metodología ágil para la gestión de productos, proyectos y servicios complejos que facilita un desarrollo mantenido e incremental.
 ***
 
 
