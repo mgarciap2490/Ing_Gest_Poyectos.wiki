@@ -78,31 +78,27 @@ Por otro lado, la Pila del Sprint delimita el trabajo de un incremento específi
 >El Burn-Down chart es un resumen visual del progreso del sprint en Scrum, que muestra el trabajo pendiente en el eje Y y los días del sprint en el eje X. Actualizado diariamente con estimaciones de esfuerzo, la diagonal representa el avance ideal y se utilizan para detectar desviaciones. El objetivo del Burn-Down chart es ayudar a los equipos a realizar un seguimiento del progreso del sprint y ajustar su enfoque en consecuencia.
 ***
 # Diagrama conceptual
-*Estimación de póquer: 
+* Estimación de póquer: 
 ![image](https://github.com/mgp1046/Ing_Gest_Poyectos/assets/162352928/7369d78f-3851-474a-89a0-ddff86773715)
-*Diagrama de espina: 
+* Diagrama de espina: 
 ![image](https://github.com/mgp1046/Ing_Gest_Poyectos/assets/162352928/c92dd7d0-29b5-407a-a001-fc9d7f40d2bd)
-*Gráfico de producto: 
+* Gráfico de producto: 
 ![image](https://github.com/mgp1046/Ing_Gest_Poyectos/assets/162352928/85f25fb7-80ad-4c1b-bb77-69491bfd81c2)
 ***
 # Preguntas de comprensión
-1. ¿Por qué se recomienda el rol de Scrum Master en una empresa grande con rotación del personal?
+* ¿Por qué se recomienda el rol de Scrum Master en una empresa grande con rotación del personal?
+> Se recomienda el rol de Scrum Master en una empresa grande con rotación del personal porque garantiza que el marco Scrum funcione, moderando las reuniones diarias donde se resuelven los distintos impedimentos y consigue que el equipo avance.
 
-Se recomienda el rol de Scrum Master en una empresa grande con rotación del personal porque garantiza que el marco Scrum funcione, moderando las reuniones diarias donde se resuelven los distintos impedimentos y consigue que el equipo avance.
+* ¿En el marco Scrum podríamos centrarnos únicamente en las herramientas?
+> No, centrarse únicamente en las herramientas en el marco Scrum sería un error, ya que sin una base asentada en unos principios y valores Scrum, solo se conseguiría una organización lenta y unos resultados mediocres por parte del equipo.
 
-2. ¿En el marco Scrum podríamos centrarnos únicamente en las herramientas?
-No, centrarse únicamente en las herramientas en el marco Scrum sería un error, ya que sin una base asentada en unos principios y valores Scrum, solo se conseguiría una organización lenta y unos resultados mediocres por parte del equipo.
+* ¿Es importante actualizar el Gráfico Burn Down diariamente?
+> Sí, es importante actualizar el Gráfico Burn Down diariamente porque refleja el esfuerzo pendiente de todas las tareas sin terminar. En el eje Y se representan los puntos de trabajo no realizados y en el eje X los días del sprint, reflejando así el avance de un sprint en la diagonal.
 
-3. ¿Es importante actualizar el Gráfico Burn Down diariamente?
+* ¿Qué indica el WIP en la técnica Kanban?
+> El WIP (Work In Process) indica el número máximo de tareas que pueden estar simultáneamente en la misma fase del proceso y en las que el equipo puede trabajar simultáneamente.
 
-Sí, es importante actualizar el Gráfico Burn Down diariamente porque refleja el esfuerzo pendiente de todas las tareas sin terminar. En el eje Y se representan los puntos de trabajo no realizados y en el eje X los días del sprint, reflejando así el avance de un sprint en la diagonal.
-
-4. ¿Qué indica el WIP en la técnica Kanban?
-
-El WIP (Work In Process) indica el número máximo de tareas que pueden estar simultáneamente en la misma fase del proceso y en las que el equipo puede trabajar simultáneamente.
-
-5. ¿Los Diagramas de Árbol son todos iguales?
-
-No, los Diagramas de Árbol no son todos iguales ya que no existe un estándar de diagrama de árbol. Hay múltiples variaciones, como el desarrollado por Khurram Bhatti.
+* ¿Los Diagramas de Árbol son todos iguales?
+> No, los Diagramas de Árbol no son todos iguales ya que no existe un estándar de diagrama de árbol. Hay múltiples variaciones, como el desarrollado por Khurram Bhatti.
 ***
 # Enlaces de interés
