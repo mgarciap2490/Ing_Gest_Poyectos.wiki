@@ -1,14 +1,76 @@
 # Resumen de contenidos
+### AGILIDAD
+
+La gestión ágil es útil en industrias con rápida evolución y productos abstractos, permitiendo ajustes y cambios en el desarrollo para mejorar continuamente el producto. Scrum es un marco de trabajo ágil que ayuda a lograr objetivos en empresas del conocimiento.
+
+* De dónde venimos y por qué la agilidad se suele asociar con la informática
+El conocimiento evoluciona con tesis, antítesis y síntesis. Los marcos ágiles surgieron como antítesis a la ingeniería del software.
+
+* Procesos y gestión predictiva
+La ingeniería del software surgió en 1968, pero en los años 90 fue cuestionada a favor de los marcos ágiles debido a la aplicabilidad limitada de la planificación predictiva en proyectos de software.
+
+### MANIFIESTO ÁGIL
+
+Consiste en una filosofía basada en el descubrimiento de mejores métodos para desarrollar software con los que se valora a los individuos y su interacción, al software que funciona, a la colaboración con el cliente y a la respuesta al cambio.
+
+#### LOS 12 PRINCIPIOS DEL MANIFIESTO ÁGIL
+
+1. Satisfacer al cliente mediante la entrega temprana y continua del software.
+2. Requisitos cambiantes.
+3. Entregar con frecuencia software que funcione.
+4. Personal debe trabajar junto de forma coordinada.
+5. Individuos motivados ofreciéndoles oportunidades, respaldo y confianza.
+6. Conversación cara a cara.
+7. Software que funcione, principal medida del progreso.
+8. Procesos ágiles, ritmos constantes de forma indefinida.
+9. Atención continua.
+10. Simplicidad.
+11. Equipos autoorganizados.
+12. EL equipo reflexiona sobre la forma de ser más efectivo y ajusta su conducta en consecuencia.
+
+### DESMONTANDO LA GESTIÓN DE PROYECTOS
+
+Para simplificar la gestión de proyectos, se pueden utilizan tres conceptos y dos modelos de gestión: 
+- Desarrollo **completo** (se especifica completamente al inicio del proyecto)  o **incremental** (surge a medida que avanza el proyecto).
+- Trabajo **secuencial** (una fase no empieza si no finaliza la anterior) o **concurrente** (fases solapadas).
+- Conocimiento basado en **procesos** (explícito) o en **personas** (táctico). 
+
+Scrum es un **modelo ágil** que utiliza desarrollo **incremental**, trabajo **concurrente**, conocimiento basado en **personas** y equipos autogestionados.
+***
 
 
 # Glosario de términos
 
 
+***
+
+
 # Diagrama conceptual
 ![Los 12 Principios del Manifiesto Ágil](https://static.wixstatic.com/media/056276_a0b88c7599f24eb6ad09cf19634c6d26~mv2.png/v1/fill/w_1688,h_950,al_c,q_90/056276_a0b88c7599f24eb6ad09cf19634c6d26~mv2.webp)
 
+***
+
 # Preguntas de comprensión
 
+**1. ¿Por qué la gestión ágil es útil en industrias con productos abstractos y rápida evolución?**
+
+> La gestión ágil permite ajustes y cambios continuos en el desarrollo de productos abstractos, por lo que es útil en industrias con rápida evolución. Además, Scrum, un marco de trabajo ágil, ayuda a lograr objetivos en empresas del conocimiento.
+
+**2. ¿Cuáles son los valores que Scrum valora por encima de procesos inflexibles y documentación exhaustiva?**
+> Scrum valora más a los individuos y su interacción, el software funcional, la colaboración con el cliente y la adaptabilidad al cambio.
+
+**3. ¿Cómo se puede describir la gestión de proyectos basada en personas en el contexto de Scrum?**
+
+>En el contexto de Scrum, la gestión de proyectos basada en personas se refiere a la producción basada en el conocimiento tácito y depende de la habilidad y experiencia de los miembros del equipo. Esto se logra mediante la utilización de equipos autogestionados y la toma de decisiones descentralizada en el proceso de desarrollo incremental.
+
+
+**4.¿Qué es lo que aborda la segunda parte del manual de Scrum?**
+
+>La segunda parte del manual de Scrum se enfoca en cómo avanzar más allá de las prácticas iniciales, adaptando y mejorando prácticas basándose en los principios y valores de Scrum y las características del proyecto o equipo, una vez que se logra un flujo iterativo siguiendo el marco estándar descrito en los manuales, incluyendo roles, artefactos y eventos.
+
+
+
+***
 
 # Enlaces de interés
 Los principales enlaces de interés son:
