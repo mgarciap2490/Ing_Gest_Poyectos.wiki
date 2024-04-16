@@ -1,5 +1,5 @@
 # Resumen de contenidos
-###COMPROMETIDOS E IMPLICADOS
+### COMPROMETIDOS E IMPLICADOS
 En Scrum, se distingue entre dos roles: "comprometidos" e "implicados". Los comprometidos son aquellos directamente involucrados en la construcción del producto o desarrollo del servicio, mientras que los implicados son otras partes interesadas como dirección, gerencia o marketing. Se utiliza la analogía de cerdos y gallinas para ilustrar esta diferencia. En la historia de una gallina y un cerdo que consideran abrir un restaurante juntos, el cerdo decide que él estaría verdaderamente comprometido, ya que su participación implica un sacrificio real, mientras que la gallina solo estaría implicada, ya que su contribución sería menos integral y comprometida.
 
 ###ROLES
