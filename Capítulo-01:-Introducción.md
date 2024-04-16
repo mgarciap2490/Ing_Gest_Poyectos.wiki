@@ -61,7 +61,18 @@ Para trabajar con Scrum, es importante seguir el marco estándar descrito en los
 > Es un marco de trabajo de metodología ágil para la gestión de productos, proyectos y servicios complejos que facilita un desarrollo mantenido e incremental.
 
 * Manifiesto Ágil
-> _Definicion_
+> Documento que recoge 4 valores y 12 principios para el desarrollo de software y la gestión de proyectos basados en la flexibildad, colaboración y en la entrega de proyecto de forma iterativa e incremental.
+
+* Software
+> Todo aquello intangible que hay en un ordenador, incluyendo el conjunto de programas
+informáticos que indican la secuencia e instrucciones que un ordenador debe ejecutar durante su
+funcionamiento (código) y el resto de los datos que el ordenador manipula y ordena.
+
+* Ingeniería del Software
+> Rama de ingeniería enfocada en la creación, desarrollo y mantenimiento de sistemas software de calidad con el mínimo coste posible usando técinas y recursos propios de la ingenería. 
+
+* _Timeboxing_
+> Técnica de gestión del tiempo prefijado empleada en el desarrollo iterativo para mantener la producción de incrememntos del producto a un ritmo fijo aumentanto así la productividad.
 ***
 
 
