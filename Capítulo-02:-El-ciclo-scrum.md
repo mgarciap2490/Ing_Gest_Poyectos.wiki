@@ -14,7 +14,7 @@
 >Durante la reunión de planificación del sprint, el Scrum Master cumple varias funciones importantes. Actúa como mediador entre el propietario del producto y el equipo de desarrollo, facilitando la comunicación y ayudando a alcanzar acuerdos satisfactorios para ambas partes. Además, se asegura de que todas las tareas estén asignadas y de que el equipo comprenda claramente el trabajo que se va a realizar.
 ***
 # Diagrama conceptual
-![image](https://github.com/mgp1046/Ing_Gest_Poyectos/assets/162352928/57be552d-a2d5-4b0e-a081-e7fe112a8d69)
+![image](https://github.com/mgp1046/Ing_Gest_Poyectos/assets/162352928/159bd0db-f87f-4242-b723-4a32f16ed88f)
 ***
 # Preguntas de comprensión
 # Enlaces de interés
