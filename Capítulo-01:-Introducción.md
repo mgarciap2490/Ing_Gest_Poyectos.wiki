@@ -59,6 +59,9 @@ Para trabajar con Scrum, es importante seguir el marco estándar descrito en los
 
 * Scrum
 > Es un marco de trabajo de metodología ágil para la gestión de productos, proyectos y servicios complejos que facilita un desarrollo mantenido e incremental.
+
+* Manifiesto Ágil
+> _Definicion_
 ***
 
 
